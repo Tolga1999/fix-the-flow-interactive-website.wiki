@@ -30,3 +30,5 @@ Student squad A:
 * Zet ruil button onderin
 * Filter functie wat meer text geven (nog een beetje onduidelijk)
 * Knoppen juiste namen geven
+
+Ik heb merendeel van de feedback toegepast op mijn website, versie 2 is hierdoor meer user friendly en heeft een betere UI.
