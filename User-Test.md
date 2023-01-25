@@ -18,14 +18,14 @@ Ik heb 2 taken veranderd naar een scenario:
 
 Bovenstaande scenario heb ik laten testen door 2 klasgenoten, na het testen heb ik de volgende feedback gekregen:
 
-Student squad C:
+Student squad B Suus:
 
 * Kan geen informatie vinden over de plantjes
 * Zet meer informatie bij ruilgegevens
 * Maak plantje kiezen required
 * Pop ups voor plantjes bij het kiezen (feedback)
 
-Student squad A:
+Student squad A Wesley:
 
 * Zet ruil button onderin
 * Filter functie wat meer text geven (nog een beetje onduidelijk)
